@@ -1,0 +1,23 @@
+{
+  "name": "govmap-api-project",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A React project to experiment with the JavaScript functions of the GovMap API.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.21",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.1.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
